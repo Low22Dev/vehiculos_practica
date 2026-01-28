@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Formulario Lavado</title>
+</head>
+<body>
+    <h1>Taller Los pollos hermanos</h1>
+    <h3>Formulario de Ingreso</h3>
+    <form action="control.html" method="post">
+        <label for="propietario">Propietario: </label>
+        <input type="text" name="propietario" placeholder="Nombre del propietario" required>
+        <br>
+        <label for="placa">Placa: </label>
+        <input type="text" name="placa" placeholder="Placa del propietario" required>
+        <br>
+        <label for="marca">Marca: </label>
+        <select name="marca" id="">
+            <option value="m0" disabled selected>Seleccione marca auto</option>
+            <option value="m1">marca 1</option>
+            <option value="m2">marca 2</option>
+            <option value="m3">marca 3</option>
+        </select>
+
+        <br>
+        <label for="modelo">Modelo: </label>
+        <input type="text" name="modelo" placeholder="Modelo del auto" required>
+        <br>
+        <p>Tipo de servicio:<p>
+        <label for="box1">Aceite </label>
+        <input type="checkbox" name="box1" value="aceite">
+        <br>
+        <label for="box2">Balanceo </label>
+        <input type="checkbox" name="box2" value="balanceo">
+        <br>
+        <label for="box3">Alineo </label>
+        <input type="checkbox" name="box3" value="alineo">
+        <br>
+        <label for="box4">Lavado </label>
+        <input type="checkbox" name="box4" value="Lavado">
+        <p>Servicio</p>
+        </select>
+        <label for="pub">Publico</label>
+        <input type="radio" id="p1" name="pub" value="pub">
+        <label for="priv">Privado</label>
+        <input type="radio" id="p2" name="priv" value="priv">
+        <hr>
+        <input type="submit" value="Enviar datos">
+        <input type="reset" value="Borrar datos">
+    </form>
+</body>
+</html>
